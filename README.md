@@ -152,6 +152,7 @@ Discord:
 
 Facebook:
 - [Facebook Video Downloader](http://fdown.net/) $\color{green}{\texttt{Free}}$
+- [Facebook Without Account](https://facebookwithoutaccount.com/) $\color{green}{\texttt{Free}}$
 - [Who posted what?](http://whopostedwhat.com/) $\color{green}{\texttt{Free}}$
 
 Instagram:
