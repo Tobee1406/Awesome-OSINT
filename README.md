@@ -152,6 +152,7 @@ Discord:
 
 Facebook:
 - [Facebook Video Downloader](http://fdown.net/) $\color{green}{\texttt{Free}}$
+- [PeekVoya](https://peekvoya.com/) $\color{green}{\texttt{Free}}$
 - [Who posted what?](http://whopostedwhat.com/) $\color{green}{\texttt{Free}}$
 
 Instagram:
