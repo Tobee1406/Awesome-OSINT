@@ -133,6 +133,8 @@ OSINT, or Open Source Intelligence, refers to the process of collecting and anal
 - [Skype](https://www.skype.com/) $\color{green}{\texttt{Free}}$
 - [TrueCaller](https://www.truecaller.com/) $\color{green}{\texttt{Free}}$
 
+- [UserSearch](https://usersearch.com/) $\color{orange}{\texttt{Freemium}}$ - Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
+
 ## :mag: Search
 - [Baidu](https://www.baidu.com/) $\color{green}{\texttt{Free}}$ (Chinese)
 - [Bing](https://www.bing.com/) $\color{green}{\texttt{Free}}$
